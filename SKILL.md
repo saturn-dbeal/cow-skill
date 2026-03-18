@@ -84,14 +84,14 @@ Returns EIP-712 typed data JSON, foundry sign command, and curl command to submi
 
 ### Configuration
 
-Config file: `~/.openclaw/workspace/config/mcporter.json`
+Config file: `~/.config/claude/mcp_servers.json`
 
 ```json
 {
   "mcpServers": {
     "cow": {
       "command": "node",
-      "args": ["/home/daniel/.openclaw/workspace/skills/cow/dist/index.js"]
+      "args": ["/path/to/cow-mcp-server/dist/index.js"]
     }
   }
 }
